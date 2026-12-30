@@ -1,0 +1,40 @@
+FORGE SERVICES - TERMS OF USAGE & SERVICES
+Version 2 - 27 December 2026
+
+These terms are between you and Forge Services ("we", "us"). They cover the Forge application, its setup file and its updates ("Forge"). By installing or using Forge you agree to them. If you do not agree, do not install or use Forge.
+
+1. WHAT FORGE IS
+Forge is a practice range for mouse aim and recoil control, with a sensitivity converter. It works only inside its own window. It does not move your mouse, change or read other games, or give an advantage in them.
+
+2. USE AT YOUR OWN RISK
+You use Forge entirely at your own risk. You are responsible for how you use it, for your device and data, and for anything you do with it. Forge Services is not responsible for the actions of any user.
+
+3. WHAT YOU MAY DO
+You may install and use Forge for personal, lawful use. You may not sell, re-upload or rebrand Forge, or present a changed copy as the original. You may not try to extract its source code, except where the law gives you that right.
+
+4. NOT OPEN SOURCE
+Forge is closed-source software. All rights in its code, name, logo and design stay with Forge Services. The Inter typeface is included under the SIL Open Font License 1.1, and other open-source components stay under their own licences, listed in THIRD-PARTY.txt.
+
+5. OTHER GAMES AND BRANDS
+Game names are used only to label sensitivity conversions. Forge Services is not connected to or endorsed by their owners. Conversion values are measured by the community and may be wrong or go out of date.
+
+6. YOUR DATA
+Your settings, configs and scores are stored on your own device. Forge does not collect analytics. When update checks are switched on, Forge contacts the download host, which may log your IP address as any website does. When you use an access key, Forge sends that key and a scrambled id for your PC to our key server, so each key works on one PC only. The id cannot be turned back into your PC's details. If you used a key in an older version, Forge sends the same once to move it over.
+
+7. UPDATES
+When a newer version is available, Forge asks whether to install it. If you choose No, Forge closes, and it will ask again next time it opens.
+
+8. HEALTH
+Take regular breaks. Stop if you feel pain in your hand, wrist or arm, or feel unwell. Some scenes contain fast movement and flashes.
+
+9. NO WARRANTY
+Forge is provided "as is" and "as available". We do not promise that it will be free of errors, always available, or improve your performance in any game.
+
+10. LIABILITY
+As far as the law allows, Forge Services is not liable for any loss or damage that comes from using or being unable to use Forge. Nothing in these terms limits liability that cannot legally be limited, or removes your rights as a consumer.
+
+11. ENDING USE
+You can stop at any time by uninstalling Forge. Your permission to use Forge ends if you break these terms.
+
+12. CHANGES
+We may update these terms. If we do, Forge will show you the new version and ask you to agree before you carry on.
